@@ -7,6 +7,7 @@
 .agents
 .claude
 .windsurf
+.kiro
 
 # Next.js Build and Output
 /.next/
@@ -15,10 +16,11 @@
 next-env.d.ts
 
 # Prisma Specifics
-/prisma/generated
+/generated
 /prisma/migrations
 *.db
 *.db-journal
+
 
 # Secrets & Environment Variables
 .env
